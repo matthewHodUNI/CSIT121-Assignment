@@ -1,0 +1,2 @@
+Chihuahua,PET-1234,bob,6,brown,5.0
+Boxer,PET-3211,jeff,21,brown,22.0

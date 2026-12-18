@@ -1,0 +1,106 @@
+[
+    {
+        "class_name": "BorderCollie",
+        "pet_id": "PET-1001",
+        "name": "Milo",
+        "age": 4.0,
+        "colour": "Black/White",
+        "weight": 18.2
+    },
+    {
+        "class_name": "BorderCollie",
+        "pet_id": "PET-1002",
+        "name": "Ruby",
+        "age": 5.0,
+        "colour": "Red/White",
+        "weight": 21.3
+    },
+    {
+        "class_name": "BorderCollie",
+        "pet_id": "PET-1003",
+        "name": "Skye",
+        "age": 2.5,
+        "colour": "Blue Merle",
+        "weight": 16.4
+    },
+    {
+        "class_name": "Chihuahua",
+        "pet_id": "PET-1004",
+        "name": "Peanut",
+        "age": 7.0,
+        "colour": "Fawn",
+        "weight": 2.4
+    },
+    {
+        "class_name": "Chihuahua",
+        "pet_id": "PET-1005",
+        "name": "Gigi",
+        "age": 3.5,
+        "colour": "Black",
+        "weight": 3.1
+    },
+    {
+        "class_name": "Boxer",
+        "pet_id": "PET-1006",
+        "name": "Rocco",
+        "age": 6.0,
+        "colour": "Brindle",
+        "weight": 31.5
+    },
+    {
+        "class_name": "Boxer",
+        "pet_id": "PET-1007",
+        "name": "Daisy",
+        "age": 2.0,
+        "colour": "Fawn",
+        "weight": 26.2
+    },
+    {
+        "class_name": "Manx",
+        "pet_id": "PET-1008",
+        "name": "Tilly",
+        "age": 8.0,
+        "colour": "Tabby",
+        "weight": 5.6
+    },
+    {
+        "class_name": "Manx",
+        "pet_id": "PET-1009",
+        "name": "Basil",
+        "age": 1.5,
+        "colour": "Black",
+        "weight": 4.3
+    },
+    {
+        "class_name": "MaineCoon",
+        "pet_id": "PET-1010",
+        "name": "Odin",
+        "age": 4.0,
+        "colour": "Brown",
+        "weight": 7.8
+    },
+    {
+        "class_name": "MaineCoon",
+        "pet_id": "PET-1011",
+        "name": "Freya",
+        "age": 10.0,
+        "colour": "White",
+        "weight": 5.9
+    },
+    {
+        "class_name": "Bengal",
+        "pet_id": "PET-1012",
+        "name": "Luna",
+        "age": 3.0,
+        "colour": "Brown Spotted",
+        "weight": 4.8
+    },
+    {
+        "class_name": "Bengal",
+        "pet_id": "PET-1013",
+        "name": "Tiger",
+        "age": 5.0,
+        "colour": "Snow",
+        "weight": 6.1
+    }
+]
